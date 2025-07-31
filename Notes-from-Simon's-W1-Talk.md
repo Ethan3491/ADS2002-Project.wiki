@@ -1,0 +1,29 @@
+IMPORTANT REMINDERS:
+- Use train and train_annotations dataset
+- The train_annotations dataset should be used first
+- The train dataset should only be used to further our model once we have a decent performing model for the train_annotations dataset
+- AI is allowed but must acknowledge its use
+
+THINGS TO RESEARCH INTO:
+- Convolutional neural networks will be very useful
+- Google colab might have tutorials on deep learning and neural networks
+- Google colab has tensor flow and pytorch libraries which are both useful. There is also something called keras which is available through both libraries I think.
+- Research other neural networks that have been used for similar projects before, e.g. resnet. The model coefficients can be used as the starting point for our model.
+
+**PROJECT PLAN**
+
+EDA:
+- Number of correctly placed tubes
+- Number of incorrectly placed tubes
+- Can there exist multiple catheters at once
+- Are there repeated patients
+
+Identifying type of catheter in each image:
+- (list of things to do)
+
+Identify if the catheter is placed correctly or incorrectly in each image (do this for the most common type of catheter):
+- (list of things to do)
+
+
+
+
