@@ -14,9 +14,14 @@ THINGS TO RESEARCH INTO:
 
 EDA:
 - Number of correctly placed tubes
+- Distribution of tube types
+- Distribution of tube configurations
+- Distribution of patients with multiple tubes (Perhaps heatmap)
 - Number of incorrectly placed tubes
-- Can there exist multiple catheters at once
-- Are there repeated patients
+- Distribution of patients by number of images per patient
+- Investigation into above distribution: Which patient has the most images? Average number of images per patient?
+- Correlation between image quantity and total number of tubes per patient
+- Investigate potential information disparity between images of the same patient. New tubes? 
 
 Identifying type of catheter in each image:
 - (list of things to do)
