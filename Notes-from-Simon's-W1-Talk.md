@@ -13,11 +13,9 @@ THINGS TO RESEARCH INTO:
 **PROJECT PLAN**
 
 EDA:
-- Number of correctly placed tubes
 - Distribution of tube types
 - Distribution of tube configurations
 - Distribution of patients with multiple tubes (Perhaps heatmap)
-- Number of incorrectly placed tubes
 - Distribution of patients by number of images per patient
 - Investigation into above distribution: Which patient has the most images? Average number of images per patient?
 - Correlation between image quantity and total number of tubes per patient
