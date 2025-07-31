@@ -12,6 +12,12 @@ THINGS TO RESEARCH INTO:
 
 **PROJECT PLAN**
 
+Data cleaning: 
+- Ensure no missing data
+- Remove data errors
+- Brush over images to ensure there are no empty of corrupted images
+- Unify types
+
 EDA:
 - Distribution of tube types
 - Distribution of tube configurations
@@ -20,6 +26,9 @@ EDA:
 - Investigation into above distribution: Which patient has the most images? Average number of images per patient?
 - Correlation between image quantity and total number of tubes per patient
 - Investigate potential information disparity between images of the same patient. New tubes? 
+
+Data processing:
+- Create a python based method to call an image by it's ID
 
 Identifying type of catheter in each image:
 - (list of things to do)
