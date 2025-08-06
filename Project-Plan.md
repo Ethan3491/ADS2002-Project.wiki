@@ -1,14 +1,15 @@
 IMPORTANT REMINDERS:
-- Use train and train_annotations dataset
+- AI is allowed but must acknowledge its use
+- train dataset has 30083 rows of data, which matches with the 30083 images in the train folder (a patient could have multiple images)
+- train_annotations has only 17999 rows of data, some of which belong to the same image (since some images require several annotations)
 - The train_annotations dataset should be used first
 - The train dataset should only be used to further our model once we have a decent performing model for the train_annotations dataset
-- AI is allowed but must acknowledge its use
 
 THINGS TO RESEARCH INTO:
-- Convolutional neural networks will be very useful
+- Convolutional neural networks are pivotal in classification problems like these
 - Google colab might have tutorials on deep learning and neural networks
-- Google colab has tensor flow and pytorch libraries which are both useful. There is also something called keras which is available through both libraries I think.
-- Research other neural networks that have been used for similar projects before, e.g. resnet. The model coefficients can be used as the starting point for our model.
+- We should use either pytorch, or tensor flow with its in-built module keras. Apparently tensor flow and keras makes for simpler code.
+- Research other neural networks that have been used for similar projects before, e.g. ResNet. The model coefficients can be used as the starting point for our model. The tf.keras.applications module has pre-trained ResNet models.
 
 **PROJECT PLAN**
 
