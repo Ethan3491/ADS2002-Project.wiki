@@ -1,10 +1,10 @@
 TASKS BY NEXT WEEK:
->Xiang: Complete EDA
->Ethan Investigate how a model can identify catheters using the annotation coordinates
->Denisha: Research into CNNs and experiment using them + Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
->Pasha: Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
->Russel: Complete EDA
->Kane: Research into neural networks
+* Xiang: Complete EDA
+* Ethan Investigate how a model can identify catheters using the annotation coordinates
+* Denisha: Research into CNNs and experiment using them + Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
+* Pasha: Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
+* Russel: Complete EDA
+* Kane: Research into neural networks
 
 
 IMPORTANT REMINDERS:
