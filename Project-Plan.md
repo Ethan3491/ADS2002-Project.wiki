@@ -33,7 +33,7 @@ EDA:
 - Distribution of tube configurations
 - Distribution of patients with multiple tubes (Perhaps heatmap)
 - Distribution of patients by number of images per patient
-- <b>Investigation into above distribution: Which patient has the most images? Average number of images per patient?</b>
+- <s>Investigation into above distribution: Which patient has the most images? Average number of images per patient?</s>
 - Correlation between image quantity and total number of tubes per patient
 - Investigate potential information disparity between images of the same patient. New tubes? 
 - groupings of Normal - Abnormal - Borderline based on binary combinations for all tube types
