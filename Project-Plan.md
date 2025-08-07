@@ -1,4 +1,4 @@
-TASKS BY NEXT WEEK:
+TASKS TO COMPLETE BY NEXT WEEK:
 * Xiang: Complete EDA
 * Ethan Investigate how a model can identify catheters using the annotation coordinates
 * Denisha: Research into CNNs and experiment using them + Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
