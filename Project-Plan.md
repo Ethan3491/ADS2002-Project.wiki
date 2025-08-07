@@ -33,9 +33,10 @@ EDA:
 - Distribution of tube configurations
 - Distribution of patients with multiple tubes (Perhaps heatmap)
 - Distribution of patients by number of images per patient
-- Investigation into above distribution: Which patient has the most images? Average number of images per patient?
+- <b>Investigation into above distribution: Which patient has the most images? Average number of images per patient?</b>
 - Correlation between image quantity and total number of tubes per patient
 - Investigate potential information disparity between images of the same patient. New tubes? 
+- groupings of Normal - Abnormal - Borderline based on binary combinations for all tube types
 
 Data processing:
 - Create a python based method to call an image by it's ID
@@ -49,3 +50,5 @@ Identify if the catheter is placed correctly or incorrectly in each image (do th
 
 
 
+
+***
