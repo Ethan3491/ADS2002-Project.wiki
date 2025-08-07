@@ -1,3 +1,12 @@
+TASKS BY NEXT WEEK:
+Xiang: Complete EDA
+Ethan Investigate how a model can identify catheters using the annotation coordinates
+Denisha: Research into CNNs and experiment using them + Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
+Pasha: Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
+Russel: Complete EDA
+Kane: Research into neural networks
+
+
 IMPORTANT REMINDERS:
 - AI is allowed but must acknowledge its use
 - train dataset has 30083 rows of data, which matches with the 30083 images in the train folder (a patient could have multiple images)
