@@ -36,7 +36,8 @@ EDA:
 - <s>Investigation into above distribution: Which patient has the most images? Average number of images per patient?</s>
 - Correlation between image quantity and total number of tubes per patient [Dropped]
 - <s>Investigate potential information disparity between images of the same patient. New tubes?</s>
-- groupings of Normal - Abnormal - Borderline based on binary combinations for all tube types
+- <s>groupings of Normal - Abnormal - Borderline based on binary combinations for all tube types</s>
+- Investigation of the dropping of variables: [NGT incompletely imaged, Swan Ganz catheter present], how much data will be lost?
 
 Data processing:
 - Create a python based method to call an image by it's ID
