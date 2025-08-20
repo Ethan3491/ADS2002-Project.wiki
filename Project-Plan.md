@@ -31,7 +31,7 @@ Data cleaning:
 EDA:
 - <s>Distribution of tube types</s>
 - <s>Distribution of tube configurations<s>
-- Distribution of patients with multiple tubes (Perhaps heatmap)
+- <s>Distribution of patients with multiple tubes (Perhaps heatmap)<s>
 - <s>Distribution of patients by number of images per patient</s>
 - <s>Investigation into above distribution: Which patient has the most images? Average number of images per patient?</s>
 - Correlation between image quantity and total number of tubes per patient [Dropped]
