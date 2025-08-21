@@ -1,10 +1,5 @@
 TASKS TO COMPLETE BY NEXT WEEK:
-* Xiang: Complete EDA
-* Ethan Investigate how a model can identify catheters using the annotation coordinates
-* Denisha: Research into CNNs and experiment using them + Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
-* Pasha: Build background knowledge on types of catheters and their purpose: ETT, NGT, CVC
-* Russel: Complete EDA
-* Kane: Research into neural networks
+- Create new tasks: Must get started on several CNN models
 
 
 IMPORTANT REMINDERS:
@@ -16,9 +11,10 @@ IMPORTANT REMINDERS:
 
 THINGS TO RESEARCH INTO:
 - Convolutional neural networks are pivotal in classification problems like these
-- Google colab might have tutorials on deep learning and neural networks
 - We should use either pytorch, or tensor flow with its in-built module keras. Apparently tensor flow and keras makes for simpler code.
 - Research other neural networks that have been used for similar projects before, e.g. ResNet. The model coefficients can be used as the starting point for our model. The tf.keras.applications module has pre-trained ResNet models.
+- LeNet 5 is another good option
+- Steps are to first load a pre-trained model, remove the final classification layer, add our own final classification layer and try to minimise a loss function. This loss function is usually "cross-entropy"
 
 **PROJECT PLAN**
 
