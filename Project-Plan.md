@@ -1,28 +1,12 @@
 TASKS TO COMPLETE BY NEXT WEEK:
-- Create new tasks: Must get started on several CNN models
-
-
-IMPORTANT REMINDERS:
-- AI is allowed but must acknowledge its use
-- train dataset has 30083 rows of data, which matches with the 30083 images in the train folder (a patient could have multiple images)
-- train_annotations has only 17999 rows of data, some of which belong to the same image (since some images require several annotations)
-- The train_annotations dataset should be used first
-- The train dataset should only be used to further our model once we have a decent performing model for the train_annotations dataset
-
-THINGS TO RESEARCH INTO:
-- Convolutional neural networks are pivotal in classification problems like these
-- We should use either pytorch, or tensor flow with its in-built module keras. Apparently tensor flow and keras makes for simpler code.
-- Research other neural networks that have been used for similar projects before, e.g. ResNet. The model coefficients can be used as the starting point for our model. The tf.keras.applications module has pre-trained ResNet models.
-- LeNet 5 is another good option
-- Steps are to first load a pre-trained model, remove the final classification layer, add our own final classification layer and try to minimise a loss function. This loss function is usually "cross-entropy"
+- Ethan: Use Lenet5 to produce a model that can identify catheters in images
+- Denisha: Use Resnet50 to produce a model that can identify catheters in images
+- Russel:
+- Xiang:
+- Kane:
+- Pasha:
 
 **PROJECT PLAN**
-
-Data cleaning: 
-- Ensure no missing data
-- Remove data errors
-- Brush over images to ensure there are no empty of corrupted images
-- Unify types
 
 EDA:
 - <s>Distribution of tube types</s>
@@ -36,10 +20,11 @@ EDA:
 - Investigation of the dropping of variables: [NGT incompletely imaged, Swan Ganz catheter present], how much data will be lost?
 
 Data processing:
-- Create a python based method to call an image by it's ID
+- <s>Create a python based method to call an image by it's ID
 
 Identifying type of catheter in each image:
-- (list of things to do)
+- Use CNNs, tesnor flow and keras
+- Steps are to first load a pre-trained model, remove the final classification layer, add our own final classification layer and try to minimise a loss function. This loss function is usually "cross-entropy"
 
 Identify if the catheter is placed correctly or incorrectly in each image (do this for the most common type of catheter):
 - (list of things to do)
