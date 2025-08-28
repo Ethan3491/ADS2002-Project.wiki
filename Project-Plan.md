@@ -1,10 +1,14 @@
 TASKS TO COMPLETE BY NEXT WEEK:
-- Ethan: Use Lenet5 to produce a model that can identify catheters in images
-- Denisha: Use Resnet50 to produce a model that can identify catheters in images
-- Russel:
-- Xiang:
-- Kane:
-- Pasha:
+- Ethan: Use Densenet to produce a model 
+- Denisha: Use Resnet50 to produce a model 
+- Russel: Create a masking process so that our models can better "see" the catheter
+- Xiang: Use just the coordinates of the catheters to create a model
+- Kane: ?
+- Pasha: Use VGG to produce a model
+
+IMPORTANT NOTES:
+- Use only images that have a SINGLE catheter present 
+- If we get great models and still have more time, maybe start to use images with multiple catheters
 
 **PROJECT PLAN**
 
@@ -14,23 +18,19 @@ EDA:
 - <s>Distribution of patients with multiple tubes (Perhaps heatmap)<s>
 - <s>Distribution of patients by number of images per patient</s>
 - <s>Investigation into above distribution: Which patient has the most images? Average number of images per patient?</s>
-- Correlation between image quantity and total number of tubes per patient [Dropped]
+- <s>Correlation between image quantity and total number of tubes per patient [Dropped]</s>
 - <s>Investigate potential information disparity between images of the same patient. New tubes?</s>
 - <s>groupings of Normal - Abnormal - Borderline based on binary combinations for all tube types</s>
-- Investigation of the dropping of variables: [NGT incompletely imaged, Swan Ganz catheter present], how much data will be lost?
+- <s>Investigation of the dropping of variables: [NGT incompletely imaged, Swan Ganz catheter present], how much data will be lost?<s>
 
-Data processing:
-- <s>Create a python based method to call an image by it's ID
+Identifying images as CVC, ETT or NGT:
+- Use various models
+- Compare accuracy, precision, etc.
+- Fine tune parameters and compare again
 
-Identifying type of catheter in each image:
-- Use CNNs, tesnor flow and keras
-- Steps are to first load a pre-trained model, remove the final classification layer, add our own final classification layer and try to minimise a loss function. This loss function is usually "cross-entropy"
-
-Identify if the catheter is placed correctly or incorrectly in each image (do this for the most common type of catheter):
-- (list of things to do)
-
-
-
-
+Identifying CVC images as correctly or incorrectly placed:
+- Use various models
+- Compare accuracy, precision, etc.
+- Fine tune parameters and compare again
 
 ***
